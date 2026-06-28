@@ -334,7 +334,11 @@ const PAGE = `<!DOCTYPE html>
           <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
           <span class="device-url mono">https://dlugomat.pl</span>
         </div>
-        <img src="/assets/dlugomat.png" alt="Długomat interfejs">
+        <picture>
+          <source srcset="/assets/dlugomat.avif" type="image/avif">
+          <source srcset="/assets/dlugomat.webp" type="image/webp">
+          <img src="/assets/dlugomat.png" alt="Długomat interfejs" width="1024" height="496" loading="lazy" decoding="async">
+        </picture>
       </div>
 
       <div class="ai-doc">
@@ -373,7 +377,11 @@ const PAGE = `<!DOCTYPE html>
           <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
           <span class="device-url mono">https://mandatomat.pl</span>
         </div>
-        <img src="/assets/mandatomat.png" alt="Mandatomat interfejs">
+        <picture>
+          <source srcset="/assets/mandatomat.avif" type="image/avif">
+          <source srcset="/assets/mandatomat.webp" type="image/webp">
+          <img src="/assets/mandatomat.png" alt="Mandatomat interfejs" width="1024" height="496" loading="lazy" decoding="async">
+        </picture>
       </div>
 
       <div class="ai-doc">
@@ -483,7 +491,11 @@ const PAGE = `<!DOCTYPE html>
           <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
           <span class="device-url mono">https://rozwodomat.pl</span>
         </div>
-        <img src="/assets/rozwodomat.png" alt="Rozwodomat interfejs">
+        <picture>
+          <source srcset="/assets/rozwodomat.avif" type="image/avif">
+          <source srcset="/assets/rozwodomat.webp" type="image/webp">
+          <img src="/assets/rozwodomat.jpg" alt="Rozwodomat interfejs" width="1024" height="572" loading="lazy" decoding="async">
+        </picture>
       </div>
 
       <div class="ai-doc">
@@ -520,7 +532,11 @@ const PAGE = `<!DOCTYPE html>
           <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
           <span class="device-url mono">https://alimentomat.pl</span>
         </div>
-        <img src="/assets/alimentomat.png" alt="Alimentomat interfejs">
+        <picture>
+          <source srcset="/assets/alimentomat.avif" type="image/avif">
+          <source srcset="/assets/alimentomat.webp" type="image/webp">
+          <img src="/assets/alimentomat.png" alt="Alimentomat interfejs" width="1024" height="496" loading="lazy" decoding="async">
+        </picture>
       </div>
 
       <div class="ai-doc">
@@ -671,7 +687,11 @@ const PAGE = `<!DOCTYPE html>
   <div class="founder-grid">
     <div class="founder-portrait">
       <div class="portrait-frame">
-        <img src="/assets/tomasz.jpg" alt="Tomasz Kotliński">
+        <picture>
+          <source srcset="/assets/tomasz.avif" type="image/avif">
+          <source srcset="/assets/tomasz.webp" type="image/webp">
+          <img src="/assets/tomasz.jpg" alt="Tomasz Kotliński" width="825" height="1024" loading="lazy" decoding="async">
+        </picture>
         <div class="portrait-stamp">
           <div class="stamp-inner">
             <div class="stamp-no mono">№ 001</div>

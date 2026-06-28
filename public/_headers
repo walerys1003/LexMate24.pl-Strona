@@ -1,0 +1,10 @@
+# Cache statycznych assetów na rok (immutable) — błyskawiczne ponowne ładowanie
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Strona HTML — zawsze świeża
+/
+  Cache-Control: public, max-age=0, must-revalidate
