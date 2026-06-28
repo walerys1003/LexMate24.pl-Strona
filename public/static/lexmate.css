@@ -30,7 +30,16 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  /* Globalny zoom 133% — odwzorowuje powiększenie ustawione w przeglądarce,
+     skaluje proporcjonalnie cały layout (tekst, odstępy, obrazy). */
+  zoom: 1.33;
+}
+/* Fallback dla przeglądarek nieobsługujących `zoom` (starsze Firefoxy) */
+@supports not (zoom: 1) {
+  html { transform: scale(1.33); transform-origin: top center; width: 75.19%; }
+}
 body {
   margin: 0;
   background: var(--ink);
